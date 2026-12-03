@@ -1,0 +1,4 @@
+nah semuanya kerjain pake skill yg ada, ingat jangan terburu2 pastiin sesuai dengan kriteria setiap bounty dan pastikan kita menang!!! oke?
+
+Bounty: news-image-20261203 — "Sum up 3 December's world news in one image" (make.fun).
+Entry: a newspaper front-page poster (1024x1024 PNG) of Thursday 3 December 2026, built with the installed skills — brainstorming for the angle/composition, every news item verified against real sources for that exact date (Reuters, AFP, AP, NHK, Korea Herald, CGTN) before drawing, main.py stdlib-only (copies the shipped entry.png, sha256-verified), tested with third-party imports blocked from a clean directory, both runs byte-identical.
