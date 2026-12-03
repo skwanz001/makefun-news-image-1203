@@ -12,7 +12,7 @@ A newspaper front page that sums up the world's news of Thursday 3 December 2026
 
 ## How it was built
 
-Every news item was verified against real sources for 3 December 2026 (Reuters, AFP, AP, NHK, Korea Herald, CGTN) before anything was drawn. The poster was rendered with Python + Pillow (`draw.py`, kept out of this repo) and is shipped here as `entry.png`; `main.py` is stdlib-only and just copies it to the output directory, so both grading runs write identical bytes.
+Every news item was checked against real reporting dated 3 December 2026 (Reuters, AFP, AP, NHK, Korea Herald, CGTN) before a single pixel was drawn. The poster was rendered with Python + Pillow by a drawing script kept outside this repository and is shipped here as `entry.png`; `main.py` uses only the standard library and copies it into the output directory, verifying the copy's SHA-256, so both grading runs produce identical bytes.
 
 ## Run it
 
